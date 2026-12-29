@@ -1,0 +1,194 @@
+[
+  {
+    "product_id": "PRODUCT-001",
+    "name": "Sample C",
+    "category": "Office",
+    "price": 94,
+    "stock": 1,
+    "record_key": "row-001"
+  },
+  {
+    "product_id": "PRODUCT-002",
+    "name": "Sample A",
+    "category": "Electronics",
+    "price": 357,
+    "stock": 1,
+    "record_key": "row-002"
+  },
+  {
+    "product_id": "PRODUCT-003",
+    "name": "Sample C",
+    "category": "Accessories",
+    "price": 147,
+    "stock": 18,
+    "record_key": "row-003"
+  },
+  {
+    "product_id": "PRODUCT-004",
+    "name": "Sample C",
+    "category": "Office",
+    "price": 445,
+    "stock": 20,
+    "record_key": "row-004"
+  },
+  {
+    "product_id": "PRODUCT-005",
+    "name": "Sample B",
+    "category": "Office",
+    "price": 151,
+    "stock": 0,
+    "record_key": "row-005"
+  },
+  {
+    "product_id": "PRODUCT-006",
+    "name": "Sample A",
+    "category": "Office",
+    "price": 353,
+    "stock": 16,
+    "record_key": "row-006"
+  },
+  {
+    "product_id": "PRODUCT-007",
+    "name": "Sample A",
+    "category": "Accessories",
+    "price": 382,
+    "stock": 10,
+    "record_key": "row-007"
+  },
+  {
+    "product_id": "PRODUCT-008",
+    "name": "Sample C",
+    "category": "Electronics",
+    "price": 107,
+    "stock": 13,
+    "record_key": "row-008"
+  },
+  {
+    "product_id": "PRODUCT-001",
+    "name": "Sample C",
+    "category": "Electronics",
+    "price": 407,
+    "stock": 26,
+    "record_key": "row-009"
+  },
+  {
+    "product_id": "PRODUCT-002",
+    "name": "Sample C",
+    "category": "Accessories",
+    "price": 222,
+    "stock": 7,
+    "record_key": "row-010"
+  },
+  {
+    "product_id": "PRODUCT-003",
+    "name": "Sample A",
+    "category": "Electronics",
+    "price": 357,
+    "stock": 13,
+    "record_key": "row-011"
+  },
+  {
+    "product_id": "PRODUCT-004",
+    "name": "Sample A",
+    "category": "Electronics",
+    "price": 178,
+    "stock": 9,
+    "record_key": "row-012"
+  },
+  {
+    "product_id": "PRODUCT-005",
+    "name": "Sample C",
+    "category": "Electronics",
+    "price": 53,
+    "stock": 6,
+    "record_key": "row-013"
+  },
+  {
+    "product_id": "PRODUCT-006",
+    "name": "Sample A",
+    "category": "Accessories",
+    "price": 168,
+    "stock": 29,
+    "record_key": "row-014"
+  },
+  {
+    "product_id": "PRODUCT-007",
+    "name": "Sample A",
+    "category": "Office",
+    "price": 52,
+    "stock": 7,
+    "record_key": "row-015"
+  },
+  {
+    "product_id": "PRODUCT-008",
+    "name": "Sample B",
+    "category": "Home",
+    "price": 197,
+    "stock": 27,
+    "record_key": "row-016"
+  },
+  {
+    "product_id": "PRODUCT-001",
+    "name": "Sample B",
+    "category": "Home",
+    "price": 421,
+    "stock": 28,
+    "record_key": "row-017"
+  },
+  {
+    "product_id": "PRODUCT-002",
+    "name": "Sample B",
+    "category": "Office",
+    "price": 323,
+    "stock": 8,
+    "record_key": "row-018"
+  },
+  {
+    "product_id": "PRODUCT-003",
+    "name": "Sample A",
+    "category": "Accessories",
+    "price": 458,
+    "stock": 3,
+    "record_key": "row-019"
+  },
+  {
+    "product_id": "PRODUCT-004",
+    "name": "Sample A",
+    "category": "Accessories",
+    "price": 187,
+    "stock": 1,
+    "record_key": "row-020"
+  },
+  {
+    "product_id": "PRODUCT-005",
+    "name": "Sample C",
+    "category": "Accessories",
+    "price": 102,
+    "stock": 19,
+    "record_key": "row-021"
+  },
+  {
+    "product_id": "PRODUCT-006",
+    "name": "Sample C",
+    "category": "Accessories",
+    "price": 222,
+    "stock": 4,
+    "record_key": "row-022"
+  },
+  {
+    "product_id": "PRODUCT-007",
+    "name": "Sample B",
+    "category": "Electronics",
+    "price": 404,
+    "stock": 9,
+    "record_key": "row-023"
+  },
+  {
+    "product_id": "PRODUCT-008",
+    "name": "Sample A",
+    "category": "Office",
+    "price": 176,
+    "stock": 16,
+    "record_key": "row-024"
+  }
+]

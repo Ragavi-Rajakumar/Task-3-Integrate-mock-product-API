@@ -1,0 +1,8 @@
+const test=require('node:test');const assert=require('node:assert/strict');const http=require('node:http');const {createHandler,products}=require('./server');
+async function withServer(fn){const server=http.createServer(createHandler);await new Promise(r=>server.listen(0,'127.0.0.1',r));try{await fn(`http://127.0.0.1:${server.address().port}`);}finally{await new Promise(r=>server.close(r));}}
+test('T01 normal: original 24 rows preserved, valid schema',async()=>withServer(async base=>{const r=await fetch(base+'/api/products');const data=await r.json();assert.equal(r.status,200);assert.equal(data.length,24);assert.equal(data[0].product_id,'PRODUCT-001');assert.equal(data[0].price,94);assert.equal(new Set(data.map(p=>p.record_key)).size,24);assert.deepEqual(data,products);}));
+test('T02 empty: successful empty array',async()=>withServer(async base=>{const r=await fetch(base+'/api/products?mode=empty');assert.equal(r.status,200);assert.deepEqual(await r.json(),[]);}));
+test('T03 error: HTTP 503',async()=>withServer(async base=>{const r=await fetch(base+'/api/products?mode=error');assert.equal(r.status,503);assert.match((await r.json()).error,/outage/);}));
+test('T04 constraint violation: invalid negative price fixture',async()=>withServer(async base=>{const r=await fetch(base+'/api/products?mode=invalid');const data=await r.json();assert.equal(r.status,200);assert.ok(data.some(p=>p.price<0));}));
+test('T05 static UI: page and script served',async()=>withServer(async base=>{assert.match(await (await fetch(base)).text(),/Shop all products/);assert.match(await (await fetch(base+'/app.js')).text(),/Loading products/);}));
+test('T06 unknown route: 404',async()=>withServer(async base=>{assert.equal((await fetch(base+'/missing')).status,404);}));

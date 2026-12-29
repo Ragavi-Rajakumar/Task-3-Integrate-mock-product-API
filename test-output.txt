@@ -1,0 +1,14 @@
+✔ T01 normal: original 24 rows preserved, valid schema (133.768768ms)
+✔ T02 empty: successful empty array (37.233055ms)
+✔ T03 error: HTTP 503 (9.409939ms)
+✔ T04 constraint violation: invalid negative price fixture (6.413052ms)
+✔ T05 static UI: page and script served (19.9274ms)
+✔ T06 unknown route: 404 (9.49617ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 431.204106

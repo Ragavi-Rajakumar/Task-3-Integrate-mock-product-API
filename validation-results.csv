@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,HTTP 200 and 24 preserved product rows,HTTP 200; 24 rows; all original fields preserved,PASS,test-output.txt
+T02,Missing or empty input,HTTP 200 and empty JSON array,HTTP 200; [],PASS,test-output.txt
+T03,API error,HTTP 503 with error JSON,HTTP 503; simulated outage message,PASS,test-output.txt
+T04,Constraint violation,Invalid fixture contains negative price and UI validation rejects it,HTTP 200; synthetic negative price returned (browser rejection requires manual check),PARTIAL (API verified; browser manual check pending),test-output.txt and browser invalid mode
+T05,Static UI,HTML and JavaScript served,HTML and JavaScript returned successfully,PASS,test-output.txt
+T06,Unknown route,HTTP 404,HTTP 404,PASS,test-output.txt
